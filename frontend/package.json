@@ -1,6 +1,7 @@
 {
   "name": "ai-interview-platform-frontend",
   "version": "1.0.0",
+  "type": "module",
   "description": "Frontend for AI Interview Platform",
   "private": true,
   "dependencies": {
@@ -10,7 +11,7 @@
     "zustand": "^4.5.0",
     "axios": "^1.6.7",
     "framer-motion": "^11.0.5",
-    "lucide-react": "^0.index.336",
+    "lucide-react": "^0.336.0",
     "react-hot-toast": "^2.4.1"
   },
   "devDependencies": {
